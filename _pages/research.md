@@ -17,7 +17,7 @@ Submitted, 2026. [[ArXiv]](https://arxiv.org/abs/2605.14363)
 
 **[8]** Policy Iteration Achieves Regularized Equilibrium under Time Inconsistency. (with [Yu-Jui Huang](https://sites.google.com/site/yjhresearch/home) and  [Xiang Yu](https://sites.google.com/site/xiangyuama/home))
 
-Submitted, 2026. [[ArXiv]](https://arxiv.org/abs/2603.06145)
+Major revision with ***Mathematical Finance***, 2026. [[ArXiv]](https://arxiv.org/abs/2603.06145)
 
 **[7]**  Mean Field Game with Reflected Jump Diffusion Dynamics: A Linear Programming Approach. (with  [Zongxia Liang](https://math.tsinghua.edu.cn/info/1125/1623.htm) and [Xiang Yu](https://sites.google.com/site/xiangyuama/home))
 
