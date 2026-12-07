@@ -10,6 +10,9 @@ author_profile: true
 
 ## Preprints 
 
+**[10]** A Model-Free Reinforcement Learning Algorithm for Exploratory Time-Inconsistent Stochastic Control Problems.
+
+Submitted, 2026. [[ArXiv]](https://arxiv.org/abs/2612.06995v1)
 
 **[9]** Equilibrium for Time-inconsistent Mean Field Games: A Systematic Analysis by Entropy Regularization. (with [Erhan Bayraktar](https://sites.lsa.umich.edu/erhan/), [Zhenhua Wang](https://sites.google.com/view/zhenhua-wang/home), and [Xiang Yu](https://sites.google.com/site/xiangyuama/home))
 
